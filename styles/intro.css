@@ -1,0 +1,45 @@
+.intro {
+  margin-top: 120px;
+  background-image: url(../assets/image/Background_Intro.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  justify-items: center;
+  max-width: 680px;
+  margin-block: 8px;
+
+  img {
+  display: block;
+  margin-inline: auto;
+  margin-bottom: 56px;
+}
+
+  .subtitle{
+    font: var(--Subtitle);
+  }
+  .title{
+    font: var(--h1);
+    margin-block: 8px 20px;
+  }
+  .text-sm {
+    font: var(--sm);
+    color: var(--gray-300);
+  }
+
+  a {
+    color: var(--red);
+
+    &:hover {
+      color: var(--red);
+      text-decoration: underline;
+    }
+  }
+    
+}
