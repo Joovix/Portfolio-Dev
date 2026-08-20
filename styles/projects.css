@@ -1,0 +1,45 @@
+#projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  margin-block: 131px 144px ;
+  
+
+  p {
+    font: var(--Subtitle);
+    color: var(--red);
+    margin-bottom: 8px;
+  }
+
+  h2 {
+    font: var(--h2);
+    margin-bottom: 56px;
+  }
+
+    img {
+  display: block;
+  margin-inline: auto;
+  width: 306px;
+  margin-bottom: 20px;
+}
+}
+
+#cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1040px;
+
+    p {
+    font: var(--sm);
+    color: var(--gray-100);
+    
+  }
+
+  p + p {
+    font: 14px/120% var(--font-family-text);
+    color: var(--gray-200);
+    margin-top: 4px;
+  }
+}
