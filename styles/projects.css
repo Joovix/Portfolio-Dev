@@ -32,13 +32,13 @@
   max-width: 1040px;
 
     p {
-    font: var(--sm);
+     font: 700 16px/120% var(--font-family-text);
     color: var(--gray-100);
     
   }
 
   p + p {
-    font: 14px/120% var(--font-family-text);
+    font: 400 14px/120% var(--font-family-text);
     color: var(--gray-200);
     margin-top: 4px;
   }
