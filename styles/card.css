@@ -4,7 +4,10 @@
   background-color: var(--gray-400);
   border-radius: 12px;
   padding: 12px 12px 17px 12px;
+  position: relative;
   
-
+  &:hover{
+    border: 1.5px solid var(--gray-300);
+  }
 
 }

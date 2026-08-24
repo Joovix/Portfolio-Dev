@@ -8,9 +8,9 @@
   padding: 8px 16px;
   gap: 8px;
   
-  &:hover{
+  /* &:hover{
     color: inherit;
     background-color: #43464f;
-  }
+  } */
 
 }

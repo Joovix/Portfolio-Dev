@@ -23,61 +23,90 @@
   <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Inconsolata:wght@200..900&family=Maven+Pro:wght@400..900&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div id="intro">
+  <header id="intro">
     <div>
-      <header>
+      <section id="profile">
           <img src="assets/image/User.svg" alt="Foto de perfil">
           <p class="subtitle">Hello World! Meu nome é 
             <a href="">Martina Santos</a> e sou</p>
             <h1 class="title">Desenvolvedora Fullstack</h1>
-            <p class="text-sm">Transformo necessidades em aplicações reais, evolventes e funcionais. Desenvolvo sistemas através da minha paixão pela tecnologia, contribuindo com soluções inovadoras e eficazes para desafios complexos.</p>
-          </header>
+            <p class="text-sm">Transformo necessidades em aplicações reais, envolventes e funcionais. Desenvolvo sistemas através da minha paixão pela tecnologia, contribuindo com soluções inovadoras e eficazes para desafios complexos.</p>
+          </section>
         <div id="tags">
-          <a class="tag"><img src="assets/icons/GitHub.svg" alt="Icone do GitHub">GitHub</a>
-          <a class="tag"><img src="assets/icons/HTMLColor.svg" alt="Icone do HTML">HTML</a>
-          <a class="tag"><img src="assets/icons/CSSColor.svg" alt="Icone do CSS">CSS</a>
-          <a class="tag"><img src="assets/icons/JavaScriptColor.svg" alt="Icone do Javascript">Javascript</a>
-          <a class="tag"><img src="assets/icons/ReactColor.svg" alt="Icone do React">React</a>
-          <a class="tag"><img src="assets/icons/NodeColor.svg" alt="Icone do Node.js">Node.js</a>
+          <div class="tag"><img src="assets/icons/GitHub.svg" alt="Icone do GitHub">GitHub</div>
+          <div class="tag"><img src="assets/icons/HTMLColor.svg" alt="Icone do HTML">HTML</div>
+          <div class="tag"><img src="assets/icons/CSSColor.svg" alt="Icone do CSS">CSS</div>
+          <div class="tag"><img src="assets/icons/JavaScriptColor.svg" alt="Icone do Javascript">Javascript</div>
+          <div class="tag"><img src="assets/icons/ReactColor.svg" alt="Icone do React">React</div>
+          <div class="tag"><img src="assets/icons/NodeColor.svg" alt="Icone do Node.js">Node.js</div>
       </div>
     </div>
-    <img src="assets/icons/Vector.svg" alt="Icone de seta para baixo">
-  </div>
-  <section id="projects">
-    <p class="subtitle">Meu trabalho</p>
-    <h2>Veja os projetos em destaque</h2>
-    <section id="cards">
-      <a href="" class="card">
-        <img src="assets/image/Thumbnail_Project-01.png" alt="">
-        <p>Travelgram</p>
-        <p>Rede social onde as pessoas mostram os registros de suas viagens pelo mundo</p>
-      </a>
-      <a href="" class="card">
-        <img src="assets/image/Thumbnail_Project-02.png" alt="">
-        <p>Tech News</p>
-        <p>Homepage de um portal de notícias sobre a área de tecnologia</p>
-      </a>
-      <a href="" class="card">
-        <img src="assets/image/Thumbnail_Project-03.png" alt="">
-        <p>Página de receita</p>
-        <p>Página com o passo a passo de uma receita para cupcakes</p>
-      </a>
-      <a href="" class="card">
-        <img src="assets/image/Thumbnail_Project-04.png" alt="">
-        <p>Zingen</p>
-        <p>Landing Page completa e responsiva de um aplicativo de Karaokê</p>
-      </a>
-      <a href="" class="card">
-        <img src="assets/image/Thumbnail_Project-05.png" alt="">
-        <p>Refund</p>
-        <p>Um sistema para pedido e acompanhamento de reembolso</p>
-      </a>
-      <a href=""class="card">
-        <img src="assets/image/Thumbnail_Project-06.png" alt="">
-         <p>Página de turismo</p>
-        <p>Página com as principais informações para quem quer viajar para Busan</p>
-      </a>
+  </header>
+  <img class="flex" src="assets/icons/Vector.svg" alt="Icone de seta para baixo">
+  <main>
+    <section id="projects">
+      <p class="subtitle">Meu trabalho</p>
+      <h2>Veja os projetos em destaque</h2>
+      <section id="cards">
+        <a href="" class="card">
+          <img src="assets/image/Thumbnail_Project-01.png" alt="">
+          <p>Travelgram</p>
+          <p>Rede social onde as pessoas mostram os registros de suas viagens pelo mundo</p>
+        </a>
+        <a href="" class="card">
+          <img src="assets/image/Thumbnail_Project-02.png" alt="">
+          <p>Tech News</p>
+          <p>Homepage de um portal de notícias sobre a área de tecnologia</p>
+        </a>
+        <a href="" class="card">
+          <img src="assets/image/Thumbnail_Project-03.png" alt="">
+          <p>Página de receita</p>
+          <p>Página com o passo a passo de uma receita para cupcakes</p>
+        </a>
+        <a href="" class="card">
+          <img src="assets/image/Thumbnail_Project-04.png" alt="">
+          <p>Zingen</p>
+          <p>Landing Page completa e responsiva de um aplicativo de Karaokê</p>
+        </a>
+        <a href="" class="card">
+          <img src="assets/image/Thumbnail_Project-05.png" alt="">
+          <p>Refund</p>
+          <p>Um sistema para pedido e acompanhamento de reembolso</p>
+        </a>
+        <a href=""class="card">
+          <img src="assets/image/Thumbnail_Project-06.png" alt="">
+          <p>Página de turismo</p>
+          <p>Página com as principais informações para quem quer viajar para Busan</p>
+        </a>
+      </section>
     </section>
-  </section>
+    <section id="services">
+        <p class="subtitle">Meus serviços</p>
+        <h2>Como posso ajudar o seu negócio</h2>
+        <div id="service">
+          <div class="service_card">
+            <img src="assets/icons/Devices.svg" alt="">
+            <div>
+              <p>Websites e Aplicativos</p>
+              <p>Desenvolvimento de interfaces</p>
+            </div>
+          </div>
+          <div class="service_card">
+            <img src="assets/icons/HardDrives.svg" alt="">
+            <div>
+              <p>API e banco de dados</p>
+              <p>Criação de serviços do sistema </p>
+              </div>
+          </div>
+          <div class="service_card">
+            <img src="assets/icons/Infinity.svg" alt="">
+            <div>
+              <p>DevOps</p>
+              <p>Gestão e infraestrutura da aplicação</p>
+            </div>
+          </div>
+        </div>
+    </section>
+  </main>
 </body>
 </html>
