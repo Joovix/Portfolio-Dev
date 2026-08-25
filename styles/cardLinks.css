@@ -1,0 +1,29 @@
+.link {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--gray-400);
+  border-radius: 8px;
+  border: 1.5px solid var(--gray-400);
+  padding: 20px;
+  width: 400px;
+  list-style: none;
+  align-items: center;
+  gap: 12px;
+
+  &:hover {
+    border: 1.5px solid var(--blue);
+    i{
+      color: var(--blue)
+    }
+  }
+  
+
+}
+
+#contato .link div {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 12px;
+      
+    }
